@@ -1,0 +1,56 @@
+@font-face {
+  font-family: "Chenyu Luoyan";
+  src: url("./assets/fonts/chenyu-luoyan-thin.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --portfolio-font: "Chenyu Luoyan", "ChenYuluoyan", "ChenYuluoyan Thin", "Chen Yuluoyan", "Chen Yu Luo Yan", "辰宇落雁體", "辰宇落雁體 Thin", serif;
+
+  font-family: var(--portfolio-font);
+  color: #ede8d0;
+  background: #3b1e29;
+  font-synthesis: weight;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  background: #3b1e29;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+button,
+input,
+textarea,
+select {
+  font-family: var(--portfolio-font);
+}
+
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
